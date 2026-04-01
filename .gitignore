@@ -1,0 +1,70 @@
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# ==============================
+# Virtual Environment
+# ==============================
+venv/
+env/
+.venv/
+
+# ==============================
+# Environment Variables (IMPORTANT)
+# ==============================
+.env
+
+# ==============================
+# Data Files (optional)
+# ==============================
+data/*.json
+data/*.csv
+
+# If you want to keep metrics.json, comment above and use:
+# !data/metrics.json
+# If you want to keep metrics.json, comment above and use:
+# !data/metrics.json
+
+# ==============================
+# Model Files (optional)
+# ==============================
+*.h5
+*.keras
+*.pkl
+
+
+
+# ==============================
+# IDE / Editor Files
+# ==============================
+.vscode/
+.idea/
+
+# ==============================
+# OS Files
+# ==============================
+.DS_Store
+Thumbs.db
+
+# ==============================
+# Logs
+# ==============================
+logs/
+*.log
+
+# ==============================
+# NGINX local files (important)
+# ==============================
+nginx/
+D:/nginx/
+
+# ==============================
+# Temporary files
+# ==============================
+*.tmp
+*.bak
